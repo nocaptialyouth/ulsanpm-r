@@ -82,6 +82,7 @@
     ]
   }
   </script>
+<style id="category-style">.category-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 14px}.category-row .category-label{font-weight:800;font-size:14px;margin-right:4px}.category-row button{border:1px solid var(--line,#d0d7de);background:var(--white,#fff);color:inherit;border-radius:999px;padding:8px 14px;font-weight:800;font-size:14px;cursor:pointer}.category-row button.active{background:var(--teal-800,#115e59);border-color:transparent;color:#fff}.category-row button span{opacity:.75;margin-left:4px;font-weight:700}.category-note{margin:-6px 0 14px;font-size:12.5px;color:var(--muted,#5f6b7a);line-height:1.5}</style>
 </head>
 <body>
   <header class="hero">
@@ -374,6 +375,15 @@
         </div>
       </div>
 
+      <div class="category-row" aria-label="기관 분류">
+          <span class="category-label">기관 분류:</span>
+          <button type="button" data-category="회복기 지정">회복기 지정 병원 <span>1</span></button>
+          <button type="button" data-category="비회복기 병원">비회복기 병원 <span>11</span></button>
+          <button type="button" data-category="요양병원">요양병원 <span>9</span></button>
+          <button type="button" data-category="의원">의원 <span>10</span></button>
+          <button type="button" data-category="한방">한방병원·한의원 <span>9</span></button>
+      </div>
+      <p class="category-note">회복기 지정 병원은 보건복지부 제3기 재활의료기관 지정 명단(2026년 3월~2029년 2월, 전국 71곳)과 대조했습니다. 확인일: 2026년 12월 23일.</p>
       <div class="filter-panel">
         <div class="filter-grid">
           <label>
