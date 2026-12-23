@@ -18,7 +18,8 @@
         "phone":  "052-241-1114",
         "sources":  "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTYyMiM4MSMkMSMkNCMkODkkMzgxMzUxIzExIyQxIyQzIyQ3OSQ0NjE0ODEjODEjJDEjJDIjJDgz",
         "verification":  "HIRA 확인",
-        "notes":  "재활의학과 1명 검색 확인. 산재/자동차보험은 전화 확인 권장"
+        "notes":  "재활의학과 1명 검색 확인. 산재/자동차보험은 전화 확인 권장",
+        "category":  "비회복기 병원"
     },
     {
         "id":  "2",
@@ -39,7 +40,8 @@
         "phone":  "052-293-2000",
         "sources":  "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTYyMiM4MSMkMSMkNCMkOTkkNTgxMzUxIzIxIyQxIyQxIyQwMyQzNjEyMjIjNDEjJDEjJDgjJDgz / https://www.comwel.or.kr/comwel/comp/trmt/rein02.jsp",
         "verification":  "HIRA/공단 확인",
-        "notes":  "근로복지공단 재활인증의료기관 현황에 울산 중구 기관으로 확인"
+        "notes":  "근로복지공단 재활인증의료기관 현황에 울산 중구 기관으로 확인",
+        "category":  "요양병원"
     },
     {
         "id":  "3",
@@ -60,7 +62,8 @@
         "phone":  "052-296-0030",
         "sources":  "https://ddoga.co.kr/ltch/13/JDQ4MTYyMiM4MSMkMSMkNCMkOTkkNTgxMzUxIzExIyQxIyQ3IyQxMyQyNjE4MzIjNzEjJDEjJDgjJDgz/W01",
         "verification":  "후보/전화확인",
-        "notes":  "HIRA 직접 상세 재검색 필요. 공개 요양시설 정보상 재활치료/물리치료 표기"
+        "notes":  "HIRA 직접 상세 재검색 필요. 공개 요양시설 정보상 재활치료/물리치료 표기",
+        "category":  "요양병원"
     },
     {
         "id":  "4",
@@ -81,7 +84,8 @@
         "phone":  "052-288-6100",
         "sources":  "https://www.peonani.com/facility/1459/%ED%9A%A8%EC%84%B1%EC%9A%94%EC%96%91%EB%B3%91%EC%9B%90",
         "verification":  "후보/전화확인",
-        "notes":  "HIRA에서 중구 요양병원으로 재검색하여 재활의학과/물리치료실 여부 확인 필요"
+        "notes":  "HIRA에서 중구 요양병원으로 재검색하여 재활의학과/물리치료실 여부 확인 필요",
+        "category":  "요양병원"
     },
     {
         "id":  "5",
@@ -102,7 +106,8 @@
         "phone":  "052-259-5000",
         "sources":  "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTYyMiM4MSMkMSMkNCMkODkkMzgxMzUxIzExIyQyIyQzIyQwMCQyNjEyMjIjNDEjJDEjJDgjJDgz",
         "verification":  "HIRA 확인",
-        "notes":  "HIRA 재활의학과 1명 확인"
+        "notes":  "HIRA 재활의학과 1명 확인",
+        "category":  "비회복기 병원"
     },
     {
         "id":  "6",
@@ -123,7 +128,8 @@
         "phone":  "052-700-2580",
         "sources":  "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTYyMiM4MSMkMSMkNCMkOTkkMzgxMzUxIzMxIyQxIyQ3IyQ4OSQ0NjEwMDIjNjEjJDEjJDgjJDgz",
         "verification":  "HIRA 확인",
-        "notes":  "HIRA 재활의학과 1명 검색 확인. 주소/전화 상세 재확인 필요"
+        "notes":  "HIRA 재활의학과 1명 검색 확인. 주소/전화 상세 재확인 필요",
+        "category":  "비회복기 병원"
     },
     {
         "id":  "7",
@@ -144,7 +150,8 @@
         "phone":  "052-700-5200",
         "sources":  "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTYyMiM4MSMkMSMkNCMkOTkkMzgxMzUxIzMxIyQxIyQ3IyQ4OSQzNjE4MzIjNDEjJDEjJDQjJDgz",
         "verification":  "HIRA 확인",
-        "notes":  "HIRA 재활의학과 2명, 물리치료사/작업치료사 인력 확인"
+        "notes":  "HIRA 재활의학과 2명, 물리치료사/작업치료사 인력 확인",
+        "category":  "비회복기 병원"
     },
     {
         "id":  "8",
@@ -165,7 +172,8 @@
         "phone":  "052-265-5824",
         "sources":  "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTYyMiM4MSMkMiMkNCMkMDAkNDgxOTYxIzExIyQxIyQzIyQ4OSQzNjEyMjIjNjEjJDEjJDQjJDgz",
         "verification":  "HIRA 확인",
-        "notes":  "기관명·주소·전화 확인. 전문의 수는 HIRA 상세 재확인 필요"
+        "notes":  "기관명·주소·전화 확인. 전문의 수는 HIRA 상세 재확인 필요",
+        "category":  "의원"
     },
     {
         "id":  "9",
@@ -186,7 +194,8 @@
         "phone":  "052-225-8875",
         "sources":  "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTYyMiM4MSMkMiMkNCMkMDAkNDgxMzUxIzQxIyQxIyQ3IyQ5OSQyNjEyMjIjODEjJDEjJDYjJDgz",
         "verification":  "HIRA 확인",
-        "notes":  "HIRA 재활의학과 1명, 물리치료사 6명 검색 확인"
+        "notes":  "HIRA 재활의학과 1명, 물리치료사 6명 검색 확인",
+        "category":  "의원"
     },
     {
         "id":  "10",
@@ -207,7 +216,8 @@
         "phone":  "052-224-8885",
         "sources":  "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTYyMiM4MSMkMiMkNCMkMDAkNDgxOTYxIzMxIyQxIyQzIyQ3OSQyNjE4MzIjNjEjJDEjJDQjJDgz",
         "verification":  "HIRA 확인",
-        "notes":  "HIRA 재활의학과 2명, 물리치료사/작업치료사 확인"
+        "notes":  "HIRA 재활의학과 2명, 물리치료사/작업치료사 확인",
+        "category":  "의원"
     },
     {
         "id":  "11",
@@ -228,7 +238,8 @@
         "phone":  "052-996-0030",
         "sources":  "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTYyMiM4MSMkMSMkNCMkOTkkNTgxMzUxIzIxIyQxIyQ1IyQ2MiQyNjE0ODEjODEjJDEjJDYjJDgz",
         "verification":  "HIRA 확인",
-        "notes":  "HIRA 재활의학과 1명, 물리치료 실시기관 확인"
+        "notes":  "HIRA 재활의학과 1명, 물리치료 실시기관 확인",
+        "category":  "요양병원"
     },
     {
         "id":  "12",
@@ -249,7 +260,8 @@
         "phone":  "052-950-7500",
         "sources":  "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTYyMiM4MSMkMSMkNCMkOTkkNTgxMzUxIzIxIyQxIyQxIyQ4MiQ0NjE0ODEjNTEjJDEjJDIjJDgz",
         "verification":  "HIRA 확인",
-        "notes":  "HIRA상 재활의학과 0명이나 물리치료실 6실 확인. 재활중점 여부 전화 확인"
+        "notes":  "HIRA상 재활의학과 0명이나 물리치료실 6실 확인. 재활중점 여부 전화 확인",
+        "category":  "요양병원"
     },
     {
         "id":  "13",
@@ -268,9 +280,10 @@
         "dayRehab":  "확인필요",
         "address":  "울산광역시 남구 봉월로 161",
         "phone":  "052-261-5567",
-        "sources":  "https://urc.uuh.ulsan.kr/urc/index.php?CgCode=NM\u0026pCode=memclinic\u0026pg=6",
+        "sources":  "https://urc.uuh.ulsan.kr/urc/index.php?CgCode=NM&pCode=memclinic&pg=6",
         "verification":  "후보/전화확인",
-        "notes":  "울산대병원 협력병원 목록 기반. HIRA 상세 재검색 필요"
+        "notes":  "울산대병원 협력병원 목록 기반. HIRA 상세 재검색 필요",
+        "category":  "요양병원"
     },
     {
         "id":  "14",
@@ -289,9 +302,10 @@
         "dayRehab":  "확인필요",
         "address":  "울산광역시 남구 삼산로 51",
         "phone":  "1577-0007",
-        "sources":  "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?isNewWindow=Y\u0026ykiho=JDQ4MTYyMiM4MSMkMSMkNCMkMTMkMzgxMTkxIzExIyQyIyQzIyQwMCQzNjEwMDIjNTEjJDEjJDIjJDgz",
+        "sources":  "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?isNewWindow=Y&ykiho=JDQ4MTYyMiM4MSMkMSMkNCMkMTMkMzgxMTkxIzExIyQyIyQzIyQwMCQzNjEwMDIjNTEjJDEjJDIjJDgz",
         "verification":  "HIRA 확인",
-        "notes":  "한방재활의학과 3명 검색 확인"
+        "notes":  "한방재활의학과 3명 검색 확인",
+        "category":  "한방"
     },
     {
         "id":  "15",
@@ -312,7 +326,8 @@
         "phone":  "052-250-7000",
         "sources":  "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTYyMiM4MSMkMSMkNCMkODkkMzgxMzUxIzExIyQxIyQzIyQ5OSQyNjE4MzIjNDEjJDEjJDgjJDgz",
         "verification":  "HIRA 확인",
-        "notes":  "HIRA 재활의학과 3명 확인"
+        "notes":  "HIRA 재활의학과 3명 확인",
+        "category":  "비회복기 병원"
     },
     {
         "id":  "16",
@@ -333,7 +348,8 @@
         "phone":  "052-234-7575",
         "sources":  "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTYyMiM4MSMkMiMkNCMkMDAkNDgxOTYxIzIxIyQyIyQ1IyQwMCQyNjEwMDIjODEjJDEjJDIjJDgz",
         "verification":  "HIRA 확인",
-        "notes":  "HIRA 재활의학과 1명, 물리치료사 4명/작업치료사 2명 확인"
+        "notes":  "HIRA 재활의학과 1명, 물리치료사 4명/작업치료사 2명 확인",
+        "category":  "의원"
     },
     {
         "id":  "17",
@@ -354,7 +370,8 @@
         "phone":  "052-232-8880",
         "sources":  "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTYyMiM4MSMkMiMkNCMkMDAkMzgxMTkxIzExIyQxIyQzIyQ5MiQzNjEyMjIjNTEjJDEjJDIjJDgz",
         "verification":  "후보/전화확인",
-        "notes":  "재활의학과 전문의 여부는 확인필요. 근골격계 재활 후보로만 분류"
+        "notes":  "재활의학과 전문의 여부는 확인필요. 근골격계 재활 후보로만 분류",
+        "category":  "의원"
     },
     {
         "id":  "18",
@@ -367,7 +384,7 @@
         "careType":  "회복기/입원재활/재택의료",
         "conditions":  "뇌졸중, 뇌손상, 척수손상, 보행장애, 일상생활동작, 물리·작업치료, 재택의료",
         "specialty":  "보건복지부 제3기 회복기 재활의료기관 / 재활환자 재택의료 시범",
-        "recovery":  "제3기 지정",
+        "recovery":  "지정(제3기)",
         "workersComp":  "재활인증 확인",
         "autoInsurance":  "확인필요",
         "dayRehab":  "확인필요",
@@ -375,7 +392,8 @@
         "phone":  "052-293-8888",
         "sources":  "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTYyMiM4MSMkMSMkNCMkOTkkMzgxMzUxIzMxIyQxIyQ3IyQ3OSQyNjE0ODEjNjEjJDEjJDQjJDgz / https://www.comwel.or.kr/comwel/comp/trmt/rein02.jsp",
         "verification":  "HIRA/공식/공단 확인",
-        "notes":  "HIRA 특수진료가능분야에 회복기 재활의료기관 표시, 재활의학과 4명. 공단 재활인증의료기관에도 확인"
+        "notes":  "HIRA 특수진료가능분야에 회복기 재활의료기관 표시, 재활의학과 4명. 공단 재활인증의료기관에도 확인",
+        "category":  "회복기 지정"
     },
     {
         "id":  "19",
@@ -396,7 +414,8 @@
         "phone":  "052-280-8000",
         "sources":  "https://www.comwel.or.kr/comwel/comp/trmt/rein02.jsp / https://medieus.com/sub_detail/hospital_detail.asp?hos_num=1326",
         "verification":  "공단/후보 확인",
-        "notes":  "공단 재활인증 목록에 울산시티e병원 확인. HIRA 상세 재검색 필요"
+        "notes":  "공단 재활인증 목록에 울산시티e병원 확인. HIRA 상세 재검색 필요",
+        "category":  "비회복기 병원"
     },
     {
         "id":  "20",
@@ -417,7 +436,8 @@
         "phone":  "052-280-9000",
         "sources":  "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTYyMiM4MSMkMSMkNCMkODkkMzgxMzUxIzExIyQxIyQzIyQ3MiQ0NjEwMDIjNTEjJDEjJDIjJDgz",
         "verification":  "HIRA 확인",
-        "notes":  "HIRA상 재활의학과 0명. 울산시티e병원과 혼동 주의"
+        "notes":  "HIRA상 재활의학과 0명. 울산시티e병원과 혼동 주의",
+        "category":  "비회복기 병원"
     },
     {
         "id":  "21",
@@ -438,7 +458,8 @@
         "phone":  "052-262-5200",
         "sources":  "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTYyMiM4MSMkMSMkNCMkOTkkNTgxMzUxIzIxIyQxIyQ1IyQ5OSQzNjE4MzIjNDEjJDEjJDgjJDgz",
         "verification":  "HIRA 확인",
-        "notes":  "HIRA 병상/물리치료실 확인. 재활의학과 전문의는 상세 재확인 필요"
+        "notes":  "HIRA 병상/물리치료실 확인. 재활의학과 전문의는 상세 재확인 필요",
+        "category":  "요양병원"
     },
     {
         "id":  "22",
@@ -459,7 +480,8 @@
         "phone":  "052-231-7900",
         "sources":  "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTYyMiM4MSMkMSMkNCMkOTkkNTgxMzUxIzIxIyQxIyQ1IyQ4MiQ0NjEwMDIjNzEjJDEjJDgjJDgz",
         "verification":  "HIRA 확인",
-        "notes":  "HIRA 물리치료실 9실 검색 확인"
+        "notes":  "HIRA 물리치료실 9실 검색 확인",
+        "category":  "요양병원"
     },
     {
         "id":  "23",
@@ -478,9 +500,10 @@
         "dayRehab":  "확인필요",
         "address":  "울산광역시 울주군 삼남읍 하방로 39",
         "phone":  "055-780-1000",
-        "sources":  "https://eroum.co.kr/search/hospitalDetail?careCenterType=NURSING_HOSPITAL\u0026webYn=Y\u0026ykiho=JDQ4MTYyMiM4MSMkMSMkNCMkOTkkNTgxMzUxIzIxIyQxIyQxIyQ3MiQ0NjEwMDIjNTEjJDEjJDYjJDgz",
+        "sources":  "https://eroum.co.kr/search/hospitalDetail?careCenterType=NURSING_HOSPITAL&webYn=Y&ykiho=JDQ4MTYyMiM4MSMkMSMkNCMkOTkkNTgxMzUxIzIxIyQxIyQxIyQ3MiQ0NjEwMDIjNTEjJDEjJDYjJDgz",
         "verification":  "후보/전화확인",
-        "notes":  "공개 요양시설 정보상 전문재활치료/물리치료실 표기. HIRA 상세 재검색 필요"
+        "notes":  "공개 요양시설 정보상 전문재활치료/물리치료실 표기. HIRA 상세 재검색 필요",
+        "category":  "요양병원"
     },
     {
         "id":  "24",
@@ -501,7 +524,8 @@
         "phone":  "052-268-8999",
         "sources":  "https://www.hira.or.kr",
         "verification":  "HIRA 확인",
-        "notes":  "아산병원 출신 재활의학과 전문의 1명 상주."
+        "notes":  "아산병원 출신 재활의학과 전문의 1명 상주.",
+        "category":  "의원"
     },
     {
         "id":  "25",
@@ -522,7 +546,8 @@
         "phone":  "052-297-7475",
         "sources":  "https://www.hira.or.kr",
         "verification":  "HIRA 확인",
-        "notes":  "삼산동 아주메디컬 건물 위치."
+        "notes":  "삼산동 아주메디컬 건물 위치.",
+        "category":  "의원"
     },
     {
         "id":  "26",
@@ -543,7 +568,8 @@
         "phone":  "055-780-3000",
         "sources":  "http://www.esonhosp.com",
         "verification":  "HIRA 확인",
-        "notes":  "요양병원과 분리된 급성기/회복기 재활 병원. 전문의 3명 및 재활 인프라 다수 확인."
+        "notes":  "요양병원과 분리된 급성기/회복기 재활 병원. 전문의 3명 및 재활 인프라 다수 확인.",
+        "category":  "비회복기 병원"
     },
     {
         "id":  "27",
@@ -564,7 +590,8 @@
         "phone":  "052-274-2009",
         "sources":  "http://www.jenith.co.kr",
         "verification":  "공식 확인",
-        "notes":  "소아재활 낮병동을 갖춘 울산 내 아동/성인 통합 재활병원."
+        "notes":  "소아재활 낮병동을 갖춘 울산 내 아동/성인 통합 재활병원.",
+        "category":  "비회복기 병원"
     },
     {
         "id":  "28",
@@ -585,7 +612,8 @@
         "phone":  "052-226-1000",
         "sources":  "https://www.hira.or.kr",
         "verification":  "HIRA 확인",
-        "notes":  "신정동 옥동 인근 위치 종합병원."
+        "notes":  "신정동 옥동 인근 위치 종합병원.",
+        "category":  "비회복기 병원"
     },
     {
         "id":  "29",
@@ -606,7 +634,8 @@
         "phone":  "052-700-5288",
         "sources":  "https://www.hira.or.kr",
         "verification":  "HIRA 확인",
-        "notes":  "야음동 대단지 인근 위치."
+        "notes":  "야음동 대단지 인근 위치.",
+        "category":  "의원"
     },
     {
         "id":  "30",
@@ -627,7 +656,8 @@
         "phone":  "052-241-3114",
         "sources":  "http://kndkmc.or.kr",
         "verification":  "HIRA 확인",
-        "notes":  "동강병원 계열 병원."
+        "notes":  "동강병원 계열 병원.",
+        "category":  "비회복기 병원"
     },
     {
         "id":  "31",
@@ -648,7 +678,8 @@
         "phone":  "052-700-7588",
         "sources":  "https://www.hira.or.kr",
         "verification":  "HIRA 확인",
-        "notes":  "정형외과 및 재활의학과 각 전문의 상주."
+        "notes":  "정형외과 및 재활의학과 각 전문의 상주.",
+        "category":  "의원"
     },
     {
         "id":  "32",
@@ -669,7 +700,8 @@
         "phone":  "052-277-2282",
         "sources":  "https://www.hira.or.kr",
         "verification":  "HIRA 확인",
-        "notes":  "신천동 필그린상가 3층 위치."
+        "notes":  "신천동 필그린상가 3층 위치.",
+        "category":  "의원"
     },
     {
         "id":  "33",
@@ -690,7 +722,8 @@
         "phone":  "052-702-7777",
         "sources":  "대한한의사협회 한의원 검색 (www.akom.org)",
         "verification":  "AKOM 확인",
-        "notes":  "한방재활의학과 의료진 상주. 양·한방 협진 및 체형 교정 특화"
+        "notes":  "한방재활의학과 의료진 상주. 양·한방 협진 및 체형 교정 특화",
+        "category":  "한방"
     },
     {
         "id":  "34",
@@ -711,7 +744,8 @@
         "phone":  "052-241-3114",
         "sources":  "대한한의사협회 한의원 검색 (www.akom.org)",
         "verification":  "AKOM 확인",
-        "notes":  "강남동강병원 양·한방 협진 체계. 중풍 및 뇌신경계 재활 치료 중심"
+        "notes":  "강남동강병원 양·한방 협진 체계. 중풍 및 뇌신경계 재활 치료 중심",
+        "category":  "한방"
     },
     {
         "id":  "35",
@@ -732,7 +766,8 @@
         "phone":  "052-260-9000",
         "sources":  "대한한의사협회 한의원 검색 (www.akom.org)",
         "verification":  "AKOM 확인",
-        "notes":  "암 재활 및 도수치료 프로그램 특화. 양·한방 통합 면역 치료 운영"
+        "notes":  "암 재활 및 도수치료 프로그램 특화. 양·한방 통합 면역 치료 운영",
+        "category":  "한방"
     },
     {
         "id":  "36",
@@ -753,7 +788,8 @@
         "phone":  "052-700-8686",
         "sources":  "대한한의사협회 한의원 검색 (www.akom.org)",
         "verification":  "AKOM 확인",
-        "notes":  "여성 암 환자 통합 면역 치료 및 암 재활 프로그램 특화"
+        "notes":  "여성 암 환자 통합 면역 치료 및 암 재활 프로그램 특화",
+        "category":  "한방"
     },
     {
         "id":  "37",
@@ -774,7 +810,8 @@
         "phone":  "052-286-3355",
         "sources":  "대한한의사협회 한의원 검색 (www.akom.org)",
         "verification":  "AKOM 확인",
-        "notes":  "추나요법 및 교통사고 입원 재활 치료. 토·일요일 주말 진료 운영"
+        "notes":  "추나요법 및 교통사고 입원 재활 치료. 토·일요일 주말 진료 운영",
+        "category":  "한방"
     },
     {
         "id":  "38",
@@ -795,7 +832,8 @@
         "phone":  "052-933-1075",
         "sources":  "대한한의사협회 한의원 검색 (www.akom.org)",
         "verification":  "AKOM 확인",
-        "notes":  "교통사고 입원 치료 및 통증 추나/도수치료 특화. 소아 성장 프로그램 병행"
+        "notes":  "교통사고 입원 치료 및 통증 추나/도수치료 특화. 소아 성장 프로그램 병행",
+        "category":  "한방"
     },
     {
         "id":  "39",
@@ -816,7 +854,8 @@
         "phone":  "052-917-1010",
         "sources":  "대한한의사협회 한의원 검색 (www.akom.org)",
         "verification":  "AKOM 확인",
-        "notes":  "한방재활의학과를 진료 과목으로 운영 중"
+        "notes":  "한방재활의학과를 진료 과목으로 운영 중",
+        "category":  "한방"
     },
     {
         "id":  "40",
@@ -837,6 +876,7 @@
         "phone":  "052-275-1075",
         "sources":  "대한한의사협회 한의원 검색 (www.akom.org)",
         "verification":  "AKOM 확인",
-        "notes":  "한방재활의학과 전문의(임경태 원장) 진료 확인 (대한한의사전문의협회 등)"
+        "notes":  "한방재활의학과 전문의(임경태 원장) 진료 확인 (대한한의사전문의협회 등)",
+        "category":  "한방"
     }
 ];
