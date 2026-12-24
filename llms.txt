@@ -1,0 +1,29 @@
+# 울산 재활기관 찾기
+
+> 울산광역시 5개 구·군 재활의학과, 보건복지부 지정 제3기 회복기 재활의료기관(북울산병원), 요양병원 등 38개소 통합 검색 및 재활 골든타임, 간병비 절약 실전 가이드.
+
+이 사이트는 재활지도(https://koreapmr.com/)의 지역 사이트입니다. 재활의학과가 있는 병원·의원, 보건복지부 지정 회복기 재활의료기관, 요양병원 정보를 한곳에서 찾을 수 있게 정리했습니다.
+
+## 수록 현황 (2026년 12월 기준)
+
+- 수록 기관: 38곳 (회복기 지정 1곳, 비회복기 병원 11곳, 요양병원 9곳, 의원 10곳, 한방 7곳)
+- 회복기 지정 여부는 보건복지부 제3기 회복기 재활의료기관 지정 목록(2026년 3월~2029년 2월)을 기준으로 표시합니다.
+- 주소와 전화번호는 건강보험심사평가원 공개 자료와 각 기관이 공개한 정보를 바탕으로 정리했습니다.
+- 진료 과목, 병상, 입원 가능 여부는 바뀔 수 있으므로 방문 전에 해당 기관에 전화로 확인해야 합니다.
+- 이 사이트는 의료 상담이나 진료를 대신하지 않습니다.
+
+## 페이지
+
+- [기관 검색 (첫 화면)](https://ulsanpm-r.vercel.app/)
+- [서비스 소개](https://ulsanpm-r.vercel.app/about.html)
+- [개인정보처리방침](https://ulsanpm-r.vercel.app/privacy.html)
+- [면책 고지](https://ulsanpm-r.vercel.app/disclaimer.html)
+- [이용약관](https://ulsanpm-r.vercel.app/terms.html)
+- [문의](https://ulsanpm-r.vercel.app/contact.html)
+- [회복기 입원 기한 안내](https://ulsanpm-r.vercel.app/guide-golden-time.html)
+- [의료비 부담 줄이는 제도 안내](https://ulsanpm-r.vercel.app/guide-cost-saving.html)
+- [지역별 기관 안내](https://ulsanpm-r.vercel.app/guide-districts.html)
+
+## 관련 사이트
+
+- [재활지도 전국 포털](https://koreapmr.com/)
