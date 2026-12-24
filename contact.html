@@ -30,7 +30,7 @@
       </div>
 
       <h2>3. 빠른 수정 요청 및 제보 양식</h2>
-      <form id="contactForm" style="display: flex; flex-direction: column; gap: 15px; margin-top: 15px;" onsubmit="event.preventDefault(); alert('소중한 의견이 접수되었습니다. 검토 후 신속히 반영하겠습니다. 감사합니다.'); this.reset();">
+      <form id="contactForm" style="display: flex; flex-direction: column; gap: 15px; margin-top: 15px;" onsubmit="return sendContactMail(event, this);">
         <div>
           <label style="display: block; font-weight: 700; font-size: 13.5px; margin-bottom: 5px; color: #0f172a;">문의 구분 <span style="color: #ea580c;">*</span></label>
           <select style="width: 100%; padding: 10px 14px; border: 1px solid #fed7aa; border-radius: 8px; font-size: 14px; background: #fff;" required>
@@ -78,5 +78,16 @@
       </div>
     </div>
   </footer>
+<script>
+function sendContactMail(e, f) {
+  e.preventDefault();
+  var labels = ['문의 구분', '기관명/작성자', '회신 연락처', '내용'];
+  var vals = Array.prototype.map.call(f.querySelectorAll('select, input, textarea'), function (el) { return el.tagName === 'SELECT' ? el.options[el.selectedIndex].text : el.value.trim(); });
+  var body = vals.map(function (v, i) { return '- ' + (labels[i] || '항목') + ': ' + v; }).join('\n');
+  window.location.href = 'mailto:rkstmtk@gmail.com?subject=' + encodeURIComponent('[문의하기 및 정보 수정 요청] ' + vals[0]) + '&body=' + encodeURIComponent(body);
+  alert('메일 앱이 열립니다. 메일 창에서 보내기를 눌러야 접수됩니다.');
+  return false;
+}
+</script>
 </body>
 </html>
