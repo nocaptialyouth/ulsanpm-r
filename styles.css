@@ -1340,3 +1340,9 @@ dialog::backdrop { background: rgba(4, 33, 33, .7); backdrop-filter: blur(4px); 
   }
 }
 
+
+/* 휴대폰 화면이 옆으로 밀리거나 축소되지 않도록: 안내 칸 폭 제한, 고정 폭 광고는 작은 규격으로 */
+.guide-note > * { min-width: 0; }
+@media (max-width: 800px) {
+  ins.adsbygoogle { width: 300px !important; max-width: 100%; height: 100px !important; }
+}
